@@ -1,0 +1,134 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #111111;
+  --card: #ffffff;
+  --card-foreground: #111111;
+  --primary: #111111;
+  --primary-foreground: #ffffff;
+  --secondary: #f4f4f5;
+  --secondary-foreground: #111111;
+  --muted: #f4f4f5;
+  --muted-foreground: #52525b;
+  --accent: #6d4aff;
+  --accent-foreground: #ffffff;
+  --accent-tint: #ede9fe;
+  --accent-tint-strong: #ddd6fe;
+  --destructive: #dc2626;
+  --success: #16a34a;
+  --border: #e4e4e7;
+  --input: #d4d4d8;
+  --ring: #6d4aff;
+  --radius: 1rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html,
+  body {
+    background-color: #ffffff;
+    color: #111111;
+    font-family: var(--font-sans);
+    min-height: 100dvh;
+  }
+}
+
+@layer components {
+  .cf-card {
+    background: #ffffff;
+    border: 1px solid #e4e4e7;
+    border-radius: 16px;
+    padding: 20px;
+  }
+
+  .cf-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+    background: #111111;
+    color: #ffffff;
+    border-radius: 999px;
+    padding: 12px 22px;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 1.2;
+    transition: background-color 150ms ease, opacity 150ms ease;
+  }
+
+  .cf-btn-primary:hover:not(:disabled) {
+    background: #27272a;
+  }
+
+  .cf-btn-primary:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+
+  .cf-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    white-space: nowrap;
+    background: #ffffff;
+    color: #111111;
+    border: 1px solid #d4d4d8;
+    border-radius: 999px;
+    padding: 12px 22px;
+    font-weight: 600;
+    font-size: 15px;
+    line-height: 1.2;
+    transition: background-color 150ms ease;
+  }
+
+  .cf-btn-secondary:hover:not(:disabled) {
+    background: #f4f4f5;
+  }
+
+  .cf-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid #d4d4d8;
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 14px;
+    background: #ffffff;
+    color: #111111;
+    white-space: nowrap;
+  }
+
+  .cf-chip-active {
+    background: #111111;
+    border-color: #111111;
+    color: #ffffff;
+  }
+}

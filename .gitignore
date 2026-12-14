@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+**/node_modules/
+
+# next.js
+.next/
+**/.next/
+out/
+**/out/
+
+# build outputs
+build/
+dist/
+**/dist/
+
+# testing & coverage
+coverage/
+**/coverage/
+
+# misc
+.DS_Store
+*.pem
+
+# env files
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+**/.env.example
+
+# vercel
+.vercel
+**/.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+**/next-env.d.ts
